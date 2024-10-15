@@ -1,38 +1,51 @@
-once you have your nlu password, you may follow these steps:
+## SSH Configuration Setup for NLU
 
-1. Go to your terminal and search .ssh/config
-2. Edit with any sort of text editor, vim is conventional for terminal purposes. 
-  i.e. `vim .ssh/config`
-3. paste into your .ssh/config file:
-* Edits to be made: replace NLUG(xxxx) [replace with cci account]
-Host cci01
+Once you have your NLU password, follow these steps to configure your SSH access:
+
+1. **Open your terminal** and locate the `.ssh/config` file. You can use the `find` command or navigate directly to the `.ssh` directory.
+
+    ```bash
+    cd ~/.ssh
+    ```
+
+2. **Edit the `.ssh/config` file** with any text editor. Using `vim` is conventional for terminal purposes. To open the file with `vim`, use the following command:
+
+    ```bash
+    vim .ssh/config
+    ```
+
+3. **Copy and paste** the following content into your `.ssh/config` file. Make sure to replace the `NLUGvlsz` with your actual CCI account username (replace "NLUG(xxxx)" with your CCI account).
+
+    ```bash
+    Host cci01
         HostName blp01.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
         ControlPath ~/.ssh/control:%h:%p:%r
         ControlPersist yes
 
-Host cci02
+    Host cci02
         HostName blp02.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
         ControlPath ~/.ssh/control:%h:%p:%r
         ControlPersist yes
 
-Host cci03
+    Host cci03
         HostName blp03.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
         ControlPath ~/.ssh/control:%h:%p:%r
         ControlPersist yes
 
-Host cci04
+    Host cci04
         HostName blp04.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
         ControlPath ~/.ssh/control:%h:%p:%r
         ControlPersist yes
-Host fen01
+
+    Host fen01
         HostName dcsfen01.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -40,7 +53,7 @@ Host fen01
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci01
 
-Host fen02
+    Host fen02
         HostName dcsfen02.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -48,7 +61,7 @@ Host fen02
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci02
 
-Host fen03
+    Host fen03
         HostName dcsfen03.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -56,7 +69,7 @@ Host fen03
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci03
 
-Host fen04
+    Host fen04
         HostName dcsfen04.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -64,14 +77,15 @@ Host fen04
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci04
 
-Host npl01
+    Host npl01
         HostName nplfen01.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
         ControlPersist yes
         ControlPath ~/.ssh/control:%h:%p:%r
-        ProxyCommand ssh -q -W %h:%p
-Host drp01
+        ProxyCommand ssh -q -W %h:%p cci01
+
+    Host drp01
         HostName drpfen01.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -79,7 +93,7 @@ Host drp01
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci01
 
-Host drp02
+    Host drp02
         HostName drpfen02.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -87,7 +101,7 @@ Host drp02
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci02
 
-Host erp01
+    Host erp01
         HostName erpfen01.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
@@ -95,11 +109,15 @@ Host erp01
         ControlPath ~/.ssh/control:%h:%p:%r
         ProxyCommand ssh -q -W %h:%p cci01
 
-
-Host erp02
+    Host erp02
         HostName erpfen02.ccni.rpi.edu
         User NLUGvlsz
         ControlMaster auto
         ControlPersist yes
         ControlPath ~/.ssh/control:%h:%p:%r
-    ProxyCommand ssh -q -W %h:%p cci02
+        ProxyCommand ssh -q -W %h:%p cci02
+    ```
+
+4. **Save and exit** the editor. If using `vim`, type `:wq` and hit enter.
+
+Once this is set up, you should be able to connect to the desired hosts using your CCI account credentials.
