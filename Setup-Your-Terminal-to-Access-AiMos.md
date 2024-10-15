@@ -2,19 +2,28 @@
 
 Once you have your NLU password, follow these steps to configure your SSH access:
 
-1. **Open your terminal** and locate the `.ssh/config` file. You can use the `find` command or navigate directly to the `.ssh` directory.
+1. **Check for an existing config file**:
+    - First, check if a `.ssh/config` file already exists by running:
+    ```bash
+    cat ~/.ssh/config
+    ```
+    - If you receive a `no such file exists` error, create the file using:
+    ```bash
+    touch ~/.ssh/config
+    ```
+    - Then follow the steps below.
 
+2. **Open your terminal** and navigate to the `.ssh` directory:
     ```bash
     cd ~/.ssh
     ```
 
-2. **Edit the `.ssh/config` file** with any text editor. Using `vim` is conventional for terminal purposes. To open the file with `vim`, use the following command:
-
+3. **Edit the `.ssh/config` file** using any text editor. `vim` is commonly used for terminal purposes. To open the file with `vim`, run:
     ```bash
-    vim .ssh/config
+    vim config
     ```
 
-3. **Copy and paste** the following content into your `.ssh/config` file. Make sure to replace the `NLUGvlsz` with your actual CCI account username (replace "NLUG(xxxx)" with your CCI account).
+4. **Copy and paste** the following content into your `.ssh/config` file. Make sure to replace the `NLUGvlsz` with your actual CCI account username (replace "NLUG(xxxx)" with your CCI account):
 
     ```bash
     Host cci01
@@ -118,6 +127,6 @@ Once you have your NLU password, follow these steps to configure your SSH access
         ProxyCommand ssh -q -W %h:%p cci02
     ```
 
-4. **Save and exit** the editor. If using `vim`, type `:wq` and hit enter.
+5. **Save and exit** the editor. If using `vim`, type `:wq` and press Enter.
 
 Once this is set up, you should be able to connect to the desired hosts using your CCI account credentials.
