@@ -145,11 +145,11 @@ If you prefer an automated approach, you can use the `setup_ssh_config.sh` scrip
    chmod +x setup_ssh_config.sh
    ```
 
-2. **Run the script:**
-
-  Once the script is executable, run it by typing:
-  ```bash
-  ./setup_ssh_config.sh
-  ```
+1. **Run the script**: 
+   
+   Once the script is executable, run it by typing:
+   ```bash
+   ./setup_ssh_config.sh
+   ```
 
 The script will guide you through the configuration process, prompting you for your NLUG (CCI) account username and setting up the necessary SSH configuration.
