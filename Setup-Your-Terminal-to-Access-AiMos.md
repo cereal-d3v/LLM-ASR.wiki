@@ -130,3 +130,26 @@ Once you have your NLU password, follow these steps to configure your SSH access
 5. **Save and exit** the editor. If using `vim`, type `:wq` and press Enter.
 
 Once this is set up, you should be able to connect to the desired hosts using your CCI account credentials.
+
+## Alternative Solution Using the `setup_ssh_config.sh` Script
+
+If you prefer an automated approach, you can use the `setup_ssh_config.sh` script available in this repository.
+
+### Steps to Use the Script:
+
+1. **Make the script executable**: 
+   
+   In your terminal, run the following command to give the script execution permissions:
+
+   ```bash
+   chmod +x setup_ssh_config.sh
+   ```
+
+2. **Run the script:**
+
+  Once the script is executable, run it by typing:
+  ```bash
+  ./setup_ssh_config.sh
+  ```
+
+The script will guide you through the configuration process, prompting you for your NLUG (CCI) account username and setting up the necessary SSH configuration.
