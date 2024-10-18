@@ -46,6 +46,10 @@ In addition to the above datasets, future ASR research can benefit from combinin
 - **Speech-enhanced ASR systems** that incorporate environmental sound recognition using ESC-50, improving ASR performance in real-world settings.
 - **Fine-tuning on large datasets** like WeNetSpeech to develop models with higher accuracy and better generalization, especially for specific languages like Mandarin Chinese.
 
+## 4. **CHiME-5**
+
+[CHiME-5](https://paperswithcode.com/dataset/chime-5)
+
 ---
 
 These datasets offer a broad range of opportunities for improving ASR systems. By leveraging a combination of these resources, it is possible to build more versatile and accurate ASR systems that work well across different environments and languages.
