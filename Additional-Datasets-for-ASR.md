@@ -48,7 +48,9 @@ In addition to the above datasets, future ASR research can benefit from combinin
 
 ## 4. **CHiME-5**
 
-[CHiME-5](https://paperswithcode.com/dataset/chime-5)
+[CHiME-5](https://paperswithcode.com/dataset/chime-5) is a dataset in the CHiME series of datasets. CHiME datasets focus on voice samples with high levels of environmental noise or low fidelity, aiming to encourage robustness in ASR research. Researchers developed CHiME-5 by simulating dinner party settings, recording audio using strategically placed X-box Kinect microphones, resulting in a dataset of realistic speech, recorded using consumer-grade equipment. 
+
+### Potential Use for ASR: CHiME-5 
 
 ---
 
