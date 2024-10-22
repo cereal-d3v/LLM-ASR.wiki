@@ -38,6 +38,13 @@ WeNetSpeech can be particularly useful for developing ASR systems tailored to Ma
 ### Potential Use for ASR:
 While ESC-50 is not a traditional ASR dataset, it could be useful for building models that need to differentiate between speech and non-speech sounds. For example, it can help ASR systems learn to ignore background noise or to detect environmental sounds that could impact speech recognition quality.
 
+## 4. **CHiME-5**
+
+[CHiME-5](https://paperswithcode.com/dataset/chime-5) is a dataset in the CHiME series of datasets. CHiME datasets focus on voice samples with high levels of environmental noise or low fidelity, encouraging robustness in ASR research. Researchers developed CHiME-5 by simulating dinner party settings, recording audio using strategically placed X-Box Kinect microphones, resulting in a dataset of realistic speech, recorded using consumer-grade equipment. 
+
+### Potential Use for ASR:
+CHiME presents a unique opportunity for finding edge cases produced by sound files with multiple voices in addition to the target voice. Likewise, the consumer-grade equipment reflects real-world use cases for ASRs.
+
 ## Potential Future Directions
 
 In addition to the above datasets, future ASR research can benefit from combining these datasets to create more robust models that perform well across different languages, dialects, and noisy environments. Some ideas for using these datasets include:
@@ -45,12 +52,6 @@ In addition to the above datasets, future ASR research can benefit from combinin
 - **Multilingual ASR models** using Mozilla Common Voice’s diverse language support.
 - **Speech-enhanced ASR systems** that incorporate environmental sound recognition using ESC-50, improving ASR performance in real-world settings.
 - **Fine-tuning on large datasets** like WeNetSpeech to develop models with higher accuracy and better generalization, especially for specific languages like Mandarin Chinese.
-
-## 4. **CHiME-5**
-
-[CHiME-5](https://paperswithcode.com/dataset/chime-5) is a dataset in the CHiME series of datasets. CHiME datasets focus on voice samples with high levels of environmental noise or low fidelity, encouraging robustness in ASR research. Researchers developed CHiME-5 by simulating dinner party settings, recording audio using strategically placed X-box Kinect microphones, resulting in a dataset of realistic speech, recorded using consumer-grade equipment. 
-
-### Potential Use for ASR: CHiME-5 
 
 ---
 
