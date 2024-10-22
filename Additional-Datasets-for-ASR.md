@@ -43,7 +43,7 @@ While ESC-50 is not a traditional ASR dataset, it could be useful for building m
 [CHiME-5](https://paperswithcode.com/dataset/chime-5) is a dataset in the CHiME series of datasets. CHiME datasets focus on voice samples with high levels of environmental noise or low fidelity, encouraging robustness in ASR research. Researchers developed CHiME-5 by simulating dinner party settings, recording audio using strategically placed X-Box Kinect microphones, resulting in a dataset of realistic speech, recorded using consumer-grade equipment. 
 
 ### Key Features:
-- **Multi-channel recording: the dataset gives the user access to all Kinect recording channels of the simulated settings.
+- **Multi-channel** recording: the dataset gives the user access to all Kinect recording channels of the simulated settings.
 
 ### Potential Use for ASR:
 CHiME presents a unique opportunity for finding edge cases produced by sound files with multiple voices in addition to the target voice. Likewise, the consumer-grade equipment reflects real-world use cases for ASRs.
