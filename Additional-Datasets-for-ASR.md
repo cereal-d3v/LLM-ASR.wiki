@@ -15,9 +15,9 @@ In this section, we will cover some of the widely used datasets for training, ev
 Mozilla Common Voice can be a valuable resource for improving the accuracy of ASR systems, especially for languages with limited available data. It also supports research into accent and dialect recognition, which could enhance the adaptability of ASR systems to diverse speech patterns.
 
 ### State of the Art:
-https://paperswithcode.com/dataset/common-voice
-https://paperswithcode.com/sota/speech-recognition-on-common-voice-english
-https://paperswithcode.com/sota/speech-recognition-on-common-voice-2
+- https://paperswithcode.com/dataset/common-voice
+- https://paperswithcode.com/sota/speech-recognition-on-common-voice-english
+- https://paperswithcode.com/sota/speech-recognition-on-common-voice-2
 
 ## 2. **WeNetSpeech**
 
