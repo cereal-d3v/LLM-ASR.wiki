@@ -6,6 +6,11 @@ In this section, we will cover some of the widely used datasets for training, ev
 
 [Mozilla Common Voice](https://commonvoice.mozilla.org/en) is a free, multilingual speech dataset that is open to the public. It aims to help build better speech recognition systems for everyone, including underrepresented languages. The dataset is crowdsourced, which means anyone can contribute their voice by reading sentences aloud.
 
+##State of the Art:
+* https://paperswithcode.com/dataset/common-voice
+* https://paperswithcode.com/sota/speech-recognition-on-common-voice-english
+* https://paperswithcode.com/sota/speech-recognition-on-common-voice-2
+
 ### Key Features:
 - **Multilingual:** Supports a wide range of languages, making it ideal for building ASR systems across different regions and dialects.
 - **Diverse speakers:** The dataset includes voice samples from people of varying ages, genders, and accents, contributing to the diversity and robustness of ASR models.
@@ -14,10 +19,8 @@ In this section, we will cover some of the widely used datasets for training, ev
 ### Potential Use for ASR:
 Mozilla Common Voice can be a valuable resource for improving the accuracy of ASR systems, especially for languages with limited available data. It also supports research into accent and dialect recognition, which could enhance the adaptability of ASR systems to diverse speech patterns.
 
-### State of the Art:
-- https://paperswithcode.com/dataset/common-voice
-- https://paperswithcode.com/sota/speech-recognition-on-common-voice-english
-- https://paperswithcode.com/sota/speech-recognition-on-common-voice-2
+##Access: 
+[accessible here] (https://commonvoice.mozilla.org/en/datasets). Dataset can be downloaded in pieces and total dataset size is 83 GB.
 
 ## 2. **WeNetSpeech**
 
@@ -31,6 +34,20 @@ Mozilla Common Voice can be a valuable resource for improving the accuracy of AS
 ### Potential Use for ASR:
 WeNetSpeech can be particularly useful for developing ASR systems tailored to Mandarin Chinese. Given the scale of the dataset, it also offers opportunities for training robust models with high accuracy across different speech styles.
 
+##Access: 
+[accessible here] (https://github.com/wenet-e2e/wenetspeech) 
+
+Download using Linux shell:
+`bash utils/download_wenetspeech.sh DOWNLOAD_DIR UNTAR_DIR`
+
+Download using modelscope:
+'conda create -n modelscope python=3.7
+conda activate modelscope
+pip install torch
+pip install modelscope -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html'
+
+***
+
 ## 3. **ESC-50**
 
 [ESC-50](https://paperswithcode.com/dataset/esc-50) is an environmental sound dataset consisting of 50 classes of sounds from everyday environments, such as animal noises, human activities, and natural phenomena.
@@ -42,6 +59,10 @@ WeNetSpeech can be particularly useful for developing ASR systems tailored to Ma
 
 ### Potential Use for ASR:
 While ESC-50 is not a traditional ASR dataset, it could be useful for building models that need to differentiate between speech and non-speech sounds. For example, it can help ASR systems learn to ignore background noise or to detect environmental sounds that could impact speech recognition quality.
+
+##Access: 
+[accessible here] (https://github.com/karolpiczak/ESC-50)
+[Zip File Link (warning: 600 mb zip file that contains the whole dataset)](https://github.com/karolpiczak/ESC-50#:~:text=Download%20ESC%2D50%20dataset)
 
 ## 4. **CHiME-5**
 
@@ -60,6 +81,9 @@ In addition to the above datasets, future ASR research can benefit from combinin
 - **Multilingual ASR models** using Mozilla Common Voice’s diverse language support.
 - **Speech-enhanced ASR systems** that incorporate environmental sound recognition using ESC-50, improving ASR performance in real-world settings.
 - **Fine-tuning on large datasets** like WeNetSpeech to develop models with higher accuracy and better generalization, especially for specific languages like Mandarin Chinese.
+
+##Access: 
+[accessible here] (https://www.myairbridge.com/en/#!/folder/Cy85x6G4ulw7j491OFyuFTDKB5fX0B6F)
 
 ---
 
