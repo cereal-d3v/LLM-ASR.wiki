@@ -188,16 +188,8 @@ mkdir home
 
 	2.	Use sshfs to mount the desired directory. The usage pattern is:
 
-sshfs <USERNAME>@<HOSTNAME>:/path/to/desired/directory /path/to/mount/point -o <OPTIONS>
-
-For example, to mount your CCI home directory:
-
-sshfs EXPLname@blp01.ccni.rpi.edu:/gpfs/u/home/EXPL/EXPLname ~/mounts/home -o follow_symlinks
-
-Or, for your specific case:
-
 sshfs NLUGvlsz@blp01.ccni.rpi.edu:/gpfs/u/home/NLUG/NLUGvlsz ~/mounts/cci-home -o follow_symlinks,allow_other
-
+- replace (NLUG)vlsv with your appropriate NLUG account username.
 
 	3.	To disconnect the mount, close any open files or editors and run:
 
@@ -209,7 +201,7 @@ SSH Multiplexing Revisited
 
 If you’ve set up SSH multiplexing, you can avoid repeated authentication prompts when using sshfs. With SSH multiplexing configured, use:
 
-sshfs cci01:/gpfs/u/home/EXPL/EXPLname ~/mounts/home -o follow_symlinks
+sshfs cci01:/gpfs/u/home/NLUG/NLUGvlsv ~/mounts/home -o follow_symlinks
 
 This command will use the existing SSH control socket, reducing the need for additional authentication.
 
